@@ -165,7 +165,7 @@ await runBars({
 
     // Sleeve 1: washout dip-buy, sized by breadth.
     const dipWeight =
-      breadth >= 5 / 7 ? 0.2 : breadth >= 4 / 7 ? 0.16 : breadth >= 3 / 7 ? 0.12 : breadth >= 2 / 7 ? 0.0792 : 0;
+      breadth >= 5 / 7 ? 0.2 : breadth >= 4 / 7 ? 0.16 : breadth >= 3 / 7 ? 0.12 : breadth >= 2 / 7 ? 0.08 : 0;
     if (dipWeight > 0 && med24 > -0.06) {
       const cands = live
         .filter((s) => {
